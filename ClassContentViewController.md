@@ -1,0 +1,95 @@
+# ClassContentViewController
+
+``` swift
+class ClassContentViewController: UIViewController 
+```
+
+## Inheritance
+
+`UITableViewDataSource`, `UITableViewDelegate`, `UIViewController`
+
+## Properties
+
+### `name`
+
+``` swift
+var name : String?
+```
+
+### `filepath`
+
+``` swift
+var filepath : String?
+```
+
+### `filenames`
+
+``` swift
+var filenames: [String?] = []
+```
+
+### `previousSelection`
+
+``` swift
+var previousSelection = -1
+```
+
+### `classNameLabel`
+
+``` swift
+@IBOutlet weak var classNameLabel: UILabel!
+```
+
+### `contentTable`
+
+``` swift
+@IBOutlet weak var contentTable: UITableView!
+```
+
+## Methods
+
+### `viewDidLoad()`
+
+``` swift
+override func viewDidLoad() 
+```
+
+### `getFileNames()`
+
+``` swift
+func getFileNames()
+```
+
+### `backButtonTapped(_:)`
+
+``` swift
+@IBAction func backButtonTapped(_ sender: Any) 
+```
+
+### `tableView(_:didSelectRowAt:)`
+
+``` swift
+func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) 
+```
+
+### `prepare(for:sender:)`
+
+``` swift
+override func prepare(for segue: UIStoryboardSegue, sender: Any?) 
+```
+
+  - Parameters:
+  - value:segue: The segue object containing information about the view controllers involved in the segue.
+  - value: sender: The object that initiated the segue.
+
+### `tableView(_:numberOfRowsInSection:)`
+
+``` swift
+func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int 
+```
+
+### `tableView(_:cellForRowAt:)`
+
+``` swift
+func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell 
+```

@@ -1,0 +1,89 @@
+# SignUpViewController
+
+``` swift
+class SignUpViewController: UIViewController 
+```
+
+## Inheritance
+
+`UIViewController`
+
+## Properties
+
+### `firstNameTextField`
+
+``` swift
+@IBOutlet weak var firstNameTextField: UITextField!
+```
+
+### `lastNameTextField`
+
+``` swift
+@IBOutlet weak var lastNameTextField: UITextField!
+```
+
+### `emailTextField`
+
+``` swift
+@IBOutlet weak var emailTextField: UITextField!
+```
+
+### `passwordTextField`
+
+``` swift
+@IBOutlet weak var passwordTextField: UITextField!
+```
+
+### `signUpButton`
+
+``` swift
+@IBOutlet weak var signUpButton: UIButton!
+```
+
+### `errorLabel`
+
+``` swift
+@IBOutlet weak var errorLabel: UILabel!
+```
+
+## Methods
+
+### `viewDidLoad()`
+
+``` swift
+override func viewDidLoad() 
+```
+
+### `validateFields()`
+
+Validates the fields are correct
+Returns:​ String:​ Contains the error message if an error occurred, otherwise nil
+
+``` swift
+func validateFields() -> String? 
+```
+
+### `signUpTapped(_:)`
+
+Attempts to create the user given the information supplied
+If successful will transition to the home screen with this user logged in.
+
+``` swift
+@IBAction func signUpTapped(_ sender: Any) 
+```
+
+### `showError(_:)`
+
+Displays an error in the UI label
+
+``` swift
+func showError(_ message:String)
+```
+
+### `transitionToHome()`
+
+Instantiates a home screen view controller and transitions to it.
+
+``` swift
+func transitionToHome()
+```
