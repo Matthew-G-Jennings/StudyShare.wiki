@@ -3,7 +3,7 @@
 Example of SwiftDoc stuff in SWIFT.
 
 ``` swift
-public func identity(value : Int) -> Int
+public func identity(value: Int) -> Int 
 ```
 
 ## Parameters

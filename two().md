@@ -1,5 +1,5 @@
 # two()
 
 ``` swift
-public func two() -> Int
+public func two() -> Int 
 ```
