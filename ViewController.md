@@ -33,5 +33,5 @@ override func viewDidLoad()
 ### `setUpElements()`
 
 ``` swift
-func setUpElements()
+func setUpElements() 
 ```

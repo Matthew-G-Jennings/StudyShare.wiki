@@ -1,43 +1,43 @@
 # Group
 
 ``` swift
-struct Group
+struct Group 
 ```
 
 ## Properties
 
-### `Description`
+### `description`
 
 ``` swift
-var Description: String = ""
+var description: String = ""
 ```
 
-### `Filepath`
+### `filepath`
 
 ``` swift
-var Filepath: String = ""
+var filepath: String = ""
 ```
 
-### `Institution`
+### `institution`
 
 ``` swift
-var Institution: String = ""
+var institution: String = ""
 ```
 
-### `Name`
+### `name`
 
 ``` swift
-var Name: String = ""
+var name: String = ""
 ```
 
-### `Semester`
+### `semester`
 
 ``` swift
-var Semester: String = ""
+var semester: String = ""
 ```
 
-### `Year`
+### `year`
 
 ``` swift
-var Year: String = ""
+var year: String = ""
 ```

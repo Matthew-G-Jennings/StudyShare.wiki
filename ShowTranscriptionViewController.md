@@ -45,7 +45,7 @@ override func viewDidLoad()
 ### `loadFileToText()`
 
 ``` swift
-func loadFileToText()
+func loadFileToText() 
 ```
 
 ### `likeButtonTapped(_:)`

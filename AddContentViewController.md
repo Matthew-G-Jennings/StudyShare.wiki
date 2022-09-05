@@ -51,7 +51,7 @@ override func viewDidLoad()
 ### `getFileNames()`
 
 ``` swift
-func getFileNames()
+func getFileNames() 
 ```
 
 ### `backTapped(_:)`

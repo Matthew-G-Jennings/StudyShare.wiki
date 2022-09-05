@@ -1,5 +1,5 @@
 # Constants
 
 ``` swift
-struct Constants
+struct Constants 
 ```

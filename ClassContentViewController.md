@@ -13,13 +13,13 @@ class ClassContentViewController: UIViewController
 ### `name`
 
 ``` swift
-var name : String?
+var name: String?
 ```
 
 ### `filepath`
 
 ``` swift
-var filepath : String?
+var filepath: String?
 ```
 
 ### `filenames`
@@ -57,7 +57,7 @@ override func viewDidLoad()
 ### `getFileNames()`
 
 ``` swift
-func getFileNames()
+func getFileNames() 
 ```
 
 ### `backButtonTapped(_:)`

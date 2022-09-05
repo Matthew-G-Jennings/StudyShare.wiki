@@ -31,25 +31,25 @@ class TranscriptionViewController: UIViewController, SFSpeechRecognizerDelegate
 ### `speechRecognizer`
 
 ``` swift
-let speechRecognizer        
+let speechRecognizer 
 ```
 
 ### `recognitionTask`
 
 ``` swift
-var recognitionTask         : SFSpeechRecognitionTask?
+var recognitionTask: SFSpeechRecognitionTask?
 ```
 
 ### `recognitionRequest`
 
 ``` swift
-var recognitionRequest      : SFSpeechAudioBufferRecognitionRequest?
+var recognitionRequest: SFSpeechAudioBufferRecognitionRequest?
 ```
 
 ### `audioEngine`
 
 ``` swift
-let audioEngine             
+let audioEngine 
 ```
 
 ## Methods
@@ -87,7 +87,7 @@ override func viewDidLoad()
 ### `saveValidate()`
 
 ``` swift
-func saveValidate() -> String?
+func saveValidate() -> String? 
 ```
 
 ### `backTapped(_:)`

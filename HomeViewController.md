@@ -79,5 +79,5 @@ Stores this information in a class dedicated to holding the users info.
 Retrives and stores firstname, lastname, documentID(firebase reference to this user)
 
 ``` swift
-func setUpUserDetails()
+func setUpUserDetails() 
 ```

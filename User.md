@@ -1,7 +1,7 @@
 # User
 
 ``` swift
-struct User
+struct User 
 ```
 
 ## Properties
@@ -39,7 +39,7 @@ static var groups: [String] = ["nil"]
 ### `groupData`
 
 ``` swift
-static var groupData : [Group] = []
+static var groupData: [Group] = []
 ```
 
 ### `currentGroup`

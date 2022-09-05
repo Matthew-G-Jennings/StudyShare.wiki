@@ -51,7 +51,7 @@ override func viewDidLoad()
 ### `getGroups()`
 
 ``` swift
-func getGroups()
+func getGroups() 
 ```
 
 ### `addTapped(_:)`
@@ -72,7 +72,7 @@ Instantiates and transitions to the home view controller.
 Necessary to force reloading of the class data.
 
 ``` swift
-func transitionToHome()
+func transitionToHome() 
 ```
 
 ### `tableView(_:didSelectRowAt:)`

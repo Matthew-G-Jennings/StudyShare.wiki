@@ -1,7 +1,7 @@
 # Constants.Storyboard
 
 ``` swift
-struct Storyboard
+struct Storyboard 
 ```
 
 ## Properties

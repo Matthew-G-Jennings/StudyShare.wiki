@@ -68,7 +68,7 @@ A String with an error message if invalid, otherwise nil
 Sets error label to the given String
 
 ``` swift
-func showError(_ message:String)
+func showError(_ message:String) 
 ```
 
 ### `transitionToHome()`
@@ -76,5 +76,5 @@ func showError(_ message:String)
 Initilizes the home screen view controller and navigates to it
 
 ``` swift
-func transitionToHome()
+func transitionToHome() 
 ```

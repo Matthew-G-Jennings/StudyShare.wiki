@@ -77,7 +77,7 @@ Validates the fields are free from errors
 \-Returns:​ String containing the error message if an error occured, otherwise nil
 
 ``` swift
-func validateFields() -> String?
+func validateFields() -> String? 
 ```
 
 ### `showError(_:)`
@@ -87,7 +87,7 @@ Displays the provided error message in error UI label
 \- message:​ String:​ The error message to display
 
 ``` swift
-func showError(_ message:String)
+func showError(_ message: String) 
 ```
 
 ### `initStorage(_:)`
@@ -97,7 +97,7 @@ Should only be called from createButtonTapped and after full validation.
 \-Returns:​ String:​ The error message if an error occurred, otherwise nil
 
 ``` swift
-func initStorage(_ filePath:String)->String? 
+func initStorage(_ filePath: String) -> String? 
 ```
 
 ### `backTapped(_:)`
@@ -114,5 +114,5 @@ Instantiates and transitions to the home view controller.
 Necessary to force reloading of the class data.
 
 ``` swift
-func transitionToHome()
+func transitionToHome() 
 ```

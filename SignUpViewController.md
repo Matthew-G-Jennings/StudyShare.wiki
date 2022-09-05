@@ -77,7 +77,7 @@ If successful will transition to the home screen with this user logged in.
 Displays an error in the UI label
 
 ``` swift
-func showError(_ message:String)
+func showError(_ message: String) 
 ```
 
 ### `transitionToHome()`
@@ -85,5 +85,5 @@ func showError(_ message:String)
 Instantiates a home screen view controller and transitions to it.
 
 ``` swift
-func transitionToHome()
+func transitionToHome() 
 ```
