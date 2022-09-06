@@ -68,7 +68,7 @@ A String with an error message if invalid, otherwise nil
 Sets error label to the given String
 
 ``` swift
-func showError(_ message:String) 
+func showError(_ message: String) 
 ```
 
 ### `transitionToHome()`
