@@ -28,6 +28,12 @@ var selectedFile: String = ""
 var previousSelection = 0
 ```
 
+### `feedbackLabel`
+
+``` swift
+@IBOutlet weak var feedbackLabel: UILabel!
+```
+
 ### `typeSelector`
 
 ``` swift
@@ -52,6 +58,14 @@ override func viewDidLoad()
 
 ``` swift
 func getFileNames() 
+```
+
+### `showLabel(_:_:)`
+
+Sets label to the given String
+
+``` swift
+func showLabel(_ message: String, _ error: Bool) 
 ```
 
 ### `backTapped(_:)`
