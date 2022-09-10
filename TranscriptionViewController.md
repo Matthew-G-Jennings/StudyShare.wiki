@@ -10,6 +10,12 @@ class TranscriptionViewController: UIViewController, SFSpeechRecognizerDelegate
 
 ## Properties
 
+### `feedbackLabel`
+
+``` swift
+@IBOutlet weak var feedbackLabel: UILabel!
+```
+
 ### `fileNameField`
 
 ``` swift
@@ -82,6 +88,14 @@ override func viewDidLoad()
 
 ``` swift
 @IBAction func saveTapped(_ sender: UIButton) 
+```
+
+### `showLabel(_:_:)`
+
+Sets label to the given String
+
+``` swift
+func showLabel(_ message: String, _ error: Bool) 
 ```
 
 ### `saveValidate()`
