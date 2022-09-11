@@ -54,6 +54,12 @@ var previousSelection = -1
 override func viewDidLoad() 
 ```
 
+### `newFileAdded(_:)`
+
+``` swift
+func newFileAdded(_ filename: String)
+```
+
 ### `getFileNames()`
 
 ``` swift

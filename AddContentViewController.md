@@ -28,6 +28,12 @@ var selectedFile: String = ""
 var previousSelection = 0
 ```
 
+### `contentVC`
+
+``` swift
+var contentVC: ClassContentViewController? = nil
+```
+
 ### `feedbackLabel`
 
 ``` swift
