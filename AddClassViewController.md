@@ -16,6 +16,12 @@ class AddClassViewController: UIViewController
 var groups: [Group?] = []
 ```
 
+### `groupsFiltered`
+
+``` swift
+var groupsFiltered:[Group?] = []
+```
+
 ### `previousSelection`
 
 ``` swift
@@ -58,6 +64,12 @@ func getGroups()
 
 ``` swift
 @IBAction func addTapped(_ sender: Any) 
+```
+
+### `filterChanged(_:)`
+
+``` swift
+@IBAction func filterChanged(_ sender: Any) 
 ```
 
 ### `backTapped(_:)`
