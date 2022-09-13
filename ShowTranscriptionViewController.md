@@ -22,6 +22,12 @@ var filepath: String?
 var filename: String?
 ```
 
+### `remote`
+
+``` swift
+var remote = true
+```
+
 ### `transcriptionTitle`
 
 ``` swift
@@ -42,10 +48,16 @@ var filename: String?
 override func viewDidLoad() 
 ```
 
-### `loadFileToText()`
+### `loadFileToTextRemote()`
 
 ``` swift
-func loadFileToText() 
+func loadFileToTextRemote() 
+```
+
+### `loadFileToTextLocal()`
+
+``` swift
+func loadFileToTextLocal()
 ```
 
 ### `likeButtonTapped(_:)`

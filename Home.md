@@ -7,6 +7,7 @@
   - [CreateClassViewController](./CreateClassViewController)
   - [HomeViewController](./HomeViewController)
   - [LoginViewController](./LoginViewController)
+  - [MyContentViewController](./MyContentViewController)
   - [RecordingViewController](./RecordingViewController)
   - [SceneDelegate](./SceneDelegate)
   - [ShowNotesViewController](./ShowNotesViewController)
