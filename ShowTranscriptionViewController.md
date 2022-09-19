@@ -57,7 +57,7 @@ func loadFileToTextRemote()
 ### `loadFileToTextLocal()`
 
 ``` swift
-func loadFileToTextLocal()
+func loadFileToTextLocal() 
 ```
 
 ### `likeButtonTapped(_:)`

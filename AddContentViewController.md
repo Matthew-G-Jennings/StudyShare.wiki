@@ -31,7 +31,7 @@ var previousSelection = 0
 ### `contentVC`
 
 ``` swift
-var contentVC: ClassContentViewController? = nil
+var contentVC: ClassContentViewController?
 ```
 
 ### `feedbackLabel`

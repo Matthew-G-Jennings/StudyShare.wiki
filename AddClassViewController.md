@@ -19,7 +19,7 @@ var groups: [Group?] = []
 ### `groupsFiltered`
 
 ``` swift
-var groupsFiltered:[Group?] = []
+var groupsFiltered: [Group?] = []
 ```
 
 ### `previousSelection`
