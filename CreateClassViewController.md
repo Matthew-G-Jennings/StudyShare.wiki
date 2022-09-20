@@ -52,6 +52,12 @@ class CreateClassViewController: UIViewController
 @IBOutlet weak var errorLabel: UILabel!
 ```
 
+### `existingGroups`
+
+``` swift
+var existingGroups: [String?] = []
+```
+
 ## Methods
 
 ### `viewDidLoad()`
@@ -69,6 +75,16 @@ content.
 
 ``` swift
 @IBAction func createButtonTapped(_ sender: Any) 
+```
+
+### `getExistingGroups()`
+
+Gets the identifiers for the groups that currently exist and stores them in
+an array.
+Used to ensure uniqueness and prevent duplicate groups
+
+``` swift
+func getExistingGroups()
 ```
 
 ### `validateFields()`
