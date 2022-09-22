@@ -54,14 +54,24 @@ class SignUpViewController: UIViewController
 override func viewDidLoad() 
 ```
 
-### `validateFields()`
+### `validateFields(fname:lname:email:password:)`
 
-Validates the fields are correct
-Returns:​ String:​ Contains the error message if an error occurred, otherwise nil
+Ensures the text fields contain valid input values.
 
 ``` swift
-func validateFields() -> String? 
+func validateFields(fname: String, lname: String, email: String, password: String) -> String? 
 ```
+
+#### Parameters
+
+  - fname: \[String\] The first name value for the new account being created.
+  - lname: \[String\] The last name.
+  - email: \[String\] The email address.
+  - password: \[String\] The password.
+
+#### Returns
+
+String containing an error message if an error occurred, otherwise nil.
 
 ### `signUpTapped(_:)`
 
