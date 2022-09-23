@@ -84,7 +84,7 @@ an array.
 Used to ensure uniqueness and prevent duplicate groups
 
 ``` swift
-func getExistingGroups()
+func getExistingGroups() 
 ```
 
 ### `validateFields()`
