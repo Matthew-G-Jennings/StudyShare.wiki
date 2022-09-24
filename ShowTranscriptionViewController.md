@@ -1,5 +1,7 @@
 # ShowTranscriptionViewController
 
+Displays a transcription, the source of this transcription can be either local or remote
+
 ``` swift
 class ShowTranscriptionViewController: UIViewController 
 ```

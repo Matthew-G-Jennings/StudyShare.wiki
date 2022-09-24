@@ -1,5 +1,7 @@
 # TranscriptionViewController
 
+Allows the user to create a transcription from audio and save it locally
+
 ``` swift
 class TranscriptionViewController: UIViewController, SFSpeechRecognizerDelegate 
 ```

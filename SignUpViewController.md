@@ -1,5 +1,8 @@
 # SignUpViewController
 
+Allows the user to create a new account, provides fields for this purpose
+On creation if the fields are valid, transtions the user to the home screen
+
 ``` swift
 class SignUpViewController: UIViewController 
 ```

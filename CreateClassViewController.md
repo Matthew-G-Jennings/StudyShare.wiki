@@ -1,5 +1,8 @@
 # CreateClassViewController
 
+Allows a user to create a new class, once created the user becomes the first member of that class
+Ensures the format of the properties of a class are consistent and prevents duplicate classes
+
 ``` swift
 class CreateClassViewController: UIViewController 
 ```

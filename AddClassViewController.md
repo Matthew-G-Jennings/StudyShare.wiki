@@ -1,5 +1,7 @@
 # AddClassViewController
 
+Allows the user to select from a list of preexisting classes and join them
+
 ``` swift
 class AddClassViewController: UIViewController 
 ```

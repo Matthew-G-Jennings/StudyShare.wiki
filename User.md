@@ -1,5 +1,7 @@
 # User
 
+Stores information about the currently logged in user for use throughout the app
+
 ``` swift
 struct User 
 ```

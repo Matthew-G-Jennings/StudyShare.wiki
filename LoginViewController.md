@@ -1,5 +1,8 @@
 # LoginViewController
 
+Allows a user to log in to a pre-existing account
+If the provided credentials are correct, transitions the user to the home screen
+
 ``` swift
 class LoginViewController: UIViewController 
 ```

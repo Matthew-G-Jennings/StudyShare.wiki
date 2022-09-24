@@ -1,5 +1,7 @@
 # Group
 
+Structure used to store the information related to a group.
+
 ``` swift
 struct Group 
 ```

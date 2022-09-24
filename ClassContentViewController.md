@@ -1,5 +1,9 @@
 # ClassContentViewController
 
+Displays the remote content for a given class
+Allows a user to select and view existing content and provides navigation to allow
+more content to be added
+
 ``` swift
 class ClassContentViewController: UIViewController 
 ```

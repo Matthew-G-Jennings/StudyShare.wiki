@@ -1,5 +1,7 @@
 # MyContentViewController
 
+Allows a user to view the content they have created and have stored locally
+
 ``` swift
 class MyContentViewController: UIViewController 
 ```

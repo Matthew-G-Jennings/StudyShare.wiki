@@ -1,5 +1,7 @@
 # AddContentViewController
 
+Allows a user to add content to a class
+
 ``` swift
 class AddContentViewController: UIViewController 
 ```
