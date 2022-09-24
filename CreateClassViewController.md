@@ -90,13 +90,13 @@ Used to ensure uniqueness and prevent duplicate groups
 func getExistingGroups() 
 ```
 
-### `validateFields()`
+### `validateFields(paperCode:paperDesc:year:semester:institution:)`
 
 Validates the fields are free from errors
 \-Returns:​ String containing the error message if an error occured, otherwise nil
 
 ``` swift
-func validateFields() -> String? 
+func validateFields(paperCode: String, paperDesc: String, year: String, semester: String, institution: String) -> String? 
 ```
 
 ### `showError(_:)`
