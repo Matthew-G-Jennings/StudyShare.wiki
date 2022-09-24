@@ -9,6 +9,7 @@
     Displays the remote content for a given class
     Allows a user to select and view existing content and provides navigation to allow
     more content to be added
+  - [CreateClassViewController](./CreateClassViewController)
   - [CreateClassViewController](./CreateClassViewController):
     Allows a user to create a new class, once created the user becomes the first member of that class
     Ensures the format of the properties of a class are consistent and prevents duplicate classes
@@ -21,8 +22,10 @@
   - [MyContentViewController](./MyContentViewController):
     Allows a user to view the content they have created and have stored locally
   - [SceneDelegate](./SceneDelegate)
+  - [ShowTranscriptionViewController](./ShowTranscriptionViewController)
   - [ShowTranscriptionViewController](./ShowTranscriptionViewController):
     Displays a transcription, the source of this transcription can be either local or remote
+  - [SignUpViewController](./SignUpViewController)
   - [SignUpViewController](./SignUpViewController):
     Allows the user to create a new account, provides fields for this purpose
     On creation if the fields are valid, transtions the user to the home screen
