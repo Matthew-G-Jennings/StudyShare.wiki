@@ -55,6 +55,12 @@ func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> U
   - value: Indexpath: Represents the path to a specific location
   - Returns: Displays the class name which the user just created to the cell
 
+### `tableView(_:heightForRowAt:)`
+
+``` swift
+func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat 
+```
+
 ### `tableView(_:didSelectRowAt:)`
 
 ``` swift

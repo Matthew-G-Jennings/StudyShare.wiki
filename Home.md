@@ -15,6 +15,7 @@
   - [HomeViewController](./HomeViewController):
     Home view, displays the users classes in a table allowing them to navigate to see the content in those classes
     Provides navigate to other app functionality
+  - [HomeViewCell](./HomeViewCell)
   - [LoginViewController](./LoginViewController):
     Allows a user to log in to a pre-existing account
     If the provided credentials are correct, transitions the user to the home screen
