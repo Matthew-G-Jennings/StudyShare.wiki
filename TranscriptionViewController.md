@@ -100,10 +100,10 @@ Sets label to the given String
 func showLabel(_ message: String, _ error: Bool) 
 ```
 
-### `saveValidate()`
+### `saveValidate(fileName:)`
 
 ``` swift
-func saveValidate() -> String? 
+func saveValidate(fileName: String) -> String? 
 ```
 
 ### `backTapped(_:)`
