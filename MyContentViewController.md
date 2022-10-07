@@ -72,6 +72,12 @@ override func prepare(for segue: UIStoryboardSegue, sender: Any?)
 func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) 
 ```
 
+### `tableView(_:heightForRowAt:)`
+
+``` swift
+func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat 
+```
+
 ### `tableView(_:numberOfRowsInSection:)`
 
 ``` swift

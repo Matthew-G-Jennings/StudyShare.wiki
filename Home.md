@@ -2,16 +2,20 @@
 
   - [AddClassViewController](./AddClassViewController):
     Allows the user to select from a list of preexisting classes and join them
+  - [AddClassCell](./AddClassCell)
   - [AddContentViewController](./AddContentViewController):
     Allows a user to add content to a class
+  - [AddContentCell](./AddContentCell)
   - [AppDelegate](./AppDelegate)
   - [ClassContentViewController](./ClassContentViewController):
     Displays the remote content for a given class
     Allows a user to select and view existing content and provides navigation to allow
     more content to be added
+  - [ClassContentCell](./ClassContentCell)
   - [CreateClassViewController](./CreateClassViewController):
     Allows a user to create a new class, once created the user becomes the first member of that class
     Ensures the format of the properties of a class are consistent and prevents duplicate classes
+  - [HelpViewController](./HelpViewController)
   - [HomeViewController](./HomeViewController):
     Home view, displays the users classes in a table allowing them to navigate to see the content in those classes
     Provides navigate to other app functionality
@@ -21,6 +25,7 @@
     If the provided credentials are correct, transitions the user to the home screen
   - [MyContentViewController](./MyContentViewController):
     Allows a user to view the content they have created and have stored locally
+  - [MyContentCell](./MyContentCell)
   - [SceneDelegate](./SceneDelegate)
   - [ShowTranscriptionViewController](./ShowTranscriptionViewController):
     Displays a transcription, the source of this transcription can be either local or remote
