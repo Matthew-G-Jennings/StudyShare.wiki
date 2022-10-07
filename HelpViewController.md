@@ -16,18 +16,18 @@ class HelpViewController: UIViewController
 @IBOutlet weak var textField: UITextView!
 ```
 
-### `helpText`
-
-``` swift
-var helpText = ""
-```
-
 ## Methods
 
 ### `viewDidLoad()`
 
 ``` swift
 override func viewDidLoad() 
+```
+
+### `setHelpText()`
+
+``` swift
+func setHelpText()
 ```
 
 ### `dismissTapped(_:)`

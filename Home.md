@@ -43,6 +43,7 @@
   - [Constants.Storyboard](./Constants_Storyboard)
   - [Group](./Group):
     Structure used to store the information related to a group.
+  - [Help](./Help)
   - [User](./User):
     Stores information about the currently logged in user for use throughout the app
 

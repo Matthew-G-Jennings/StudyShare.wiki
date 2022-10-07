@@ -12,6 +12,7 @@
   - [Constants.Storyboard](./Constants.Storyboard)
   - [CreateClassViewController](./CreateClassViewController)
   - [Group](./Group)
+  - [Help](./Help)
   - [HelpViewController](./HelpViewController)
   - [HomeViewCell](./HomeViewCell)
   - [HomeViewController](./HomeViewController)

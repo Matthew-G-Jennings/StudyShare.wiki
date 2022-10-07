@@ -49,3 +49,9 @@ static var groupData: [Group] = []
 ``` swift
 static var currentGroup: String = "nil"
 ```
+
+### `currentScreen`
+
+``` swift
+static var currentScreen: String = ""
+```
