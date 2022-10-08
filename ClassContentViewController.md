@@ -60,17 +60,24 @@ override func viewDidLoad()
 
 ### `newFileAdded(_:)`
 
+Adds a new file.
+
 ``` swift
 func newFileAdded(_ filename: String) 
 ```
 
 ### `getFileNames()`
 
+Retreives the files available for this class from the remote bucket for this class.
+Reloads the table once complete.
+
 ``` swift
 func getFileNames() 
 ```
 
 ### `backButtonTapped(_:)`
+
+Dismisses this screen and sets the current screen to home.
 
 ``` swift
 @IBAction func backButtonTapped(_ sender: Any) 

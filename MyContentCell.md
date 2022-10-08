@@ -1,5 +1,7 @@
 # MyContentCell
 
+Defines a cell on the my content screen.
+
 ``` swift
 class MyContentCell: UITableViewCell
 ```

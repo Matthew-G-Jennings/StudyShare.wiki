@@ -1,5 +1,7 @@
 # HomeViewCell
 
+Defines a cell for the home screen.
+
 ``` swift
 class HomeViewCell: UITableViewCell
 ```

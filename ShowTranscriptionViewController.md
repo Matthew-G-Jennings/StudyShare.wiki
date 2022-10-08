@@ -52,11 +52,15 @@ override func viewDidLoad()
 
 ### `loadFileToTextRemote()`
 
+Handles loading of files in the case where they are stored in a remote bucket.
+
 ``` swift
 func loadFileToTextRemote() 
 ```
 
 ### `loadFileToTextLocal()`
+
+Handles loading of files in the case they are stored locally.
 
 ``` swift
 func loadFileToTextLocal() 

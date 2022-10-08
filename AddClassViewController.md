@@ -58,11 +58,16 @@ override func viewDidLoad()
 
 ### `getGroups()`
 
+Retrieves all groups which are available for the user to add.
+Stores within this class and reloads the table to show them once complete.
+
 ``` swift
 func getGroups() 
 ```
 
 ### `addTapped(_:)`
+
+Adds the currently selected class to the users list of classes as defined by UI selection
 
 ``` swift
 @IBAction func addTapped(_ sender: Any) 
@@ -70,11 +75,15 @@ func getGroups()
 
 ### `filterChanged(_:)`
 
+Performs filtering on the shown groups. Updates filtered groups whenever the filter changes.
+
 ``` swift
 @IBAction func filterChanged(_ sender: Any) 
 ```
 
 ### `backTapped(_:)`
+
+Dismisses this screen and sets the current screen to home.
 
 ``` swift
 @IBAction func backTapped(_ sender: Any) 

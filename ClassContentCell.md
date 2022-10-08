@@ -1,5 +1,7 @@
 # ClassContentCell
 
+Defines a table cell on the class content screen.
+
 ``` swift
 class ClassContentCell: UITableViewCell
 ```

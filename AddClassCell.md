@@ -1,5 +1,7 @@
 # AddClassCell
 
+Definition of a table cell on the add class screen
+
 ``` swift
 class AddClassCell: UITableViewCell
 ```

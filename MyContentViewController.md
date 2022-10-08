@@ -46,6 +46,8 @@ override func viewDidLoad()
 
 ### `getFileNames()`
 
+Retreives a list of files stored locally within the apps documents directory.
+
 ``` swift
 func getFileNames() 
 ```

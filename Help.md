@@ -1,5 +1,7 @@
 # Help
 
+Struct to hold all the text needed for help screens
+
 ``` swift
 struct Help 
 ```
